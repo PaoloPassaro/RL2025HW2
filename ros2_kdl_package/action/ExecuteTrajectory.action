@@ -1,0 +1,9 @@
+# Goal: The position target (x, y, z)
+geometry_msgs/Point target_position
+---
+# Result: A boolean wich indicate the success
+bool success
+---
+# Feedback: The current position error
+float64 position_error_norm
+
